@@ -1,1 +1,238 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111018">
+    <title>KubicDev | Sonhe. Crie. Jogue.</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #111018;
+            color: #eeeeF5;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #30283b;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+
+        .logo span {
+            color: #a77bff;
+        }
+
+        nav a {
+            color: #c9c3d5;
+            text-decoration: none;
+            margin-left: 22px;
+        }
+
+        nav a:hover {
+            color: #c39aff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px 85px;
+            background: radial-gradient(ellipse at top, #30213f, #111018 70%);
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 68px);
+            margin-bottom: 10px;
+        }
+
+        .hero h1 span {
+            color: #b48aff;
+        }
+
+        .hero p {
+            color: #bcb5ca;
+            font-size: 18px;
+        }
+
+        .section {
+            padding: 65px 8%;
+        }
+
+        .section h2 {
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1d1a27;
+            border: 1px solid #393044;
+            border-radius: 14px;
+            padding: 28px;
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #9870d6;
+        }
+
+        .card h3 {
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #bcb5ca;
+            margin-bottom: 18px;
+        }
+
+        .status {
+            display: inline-block;
+            font-size: 12px;
+            padding: 5px 11px;
+            border-radius: 20px;
+            margin-bottom: 15px;
+            background: #45351b;
+            color: #f0ce78;
+        }
+
+        .status.dev {
+            background: #263b2b;
+            color: #9bd6a4;
+        }
+
+        .button {
+            display: inline-block;
+            background: #7650ae;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #966bd1;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 1px solid #30283b;
+            color: #827b91;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero {
+                padding: 75px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Kubic<span>Dev</span></div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <h1>Bem-vindo à <span>KubicDev</span></h1>
+    <p>Sonhe. Crie. Jogue.</p>
+    <p>Um pequeno estúdio independente, grandes ideias em construção.</p>
+</section>
+
+<section class="section" id="projetos">
+    <h2>Nossos projetos</h2>
+
+    <div class="projects">
+
+        <article class="card">
+            <span class="status">Primeiro lançamento</span>
+            <h3>Backrooms VR Mobile</h3>
+            <p>
+                Entre em um ambiente misterioso, explore os corredores
+                e tente encontrar uma saída.
+            </p>
+            <a class="button" href="#downloads">
+                Em breve: downloads
+            </a>
+        </article>
+
+        <article class="card">
+            <span class="status dev">Em desenvolvimento</span>
+            <h3>Mundo Livre 2</h3>
+            <p>
+                Um mundo procedural em construção, com exploração,
+                sobrevivência e possibilidades.
+            </p>
+            <a class="button"
+               href="https://github.com/reddarkness1780-source/Mundo-Livre-2"
+               target="_blank">
+                Conhecer projeto
+            </a>
+        </article>
+
+    </div>
+</section>
+
+<section class="section" id="sobre">
+    <h2>Sobre a KubicDev</h2>
+    <p>
+        A KubicDev é uma identidade independente de criação de jogos.
+        Nosso objetivo é transformar ideias em experiências jogáveis,
+        aprendendo e evoluindo a cada projeto.
+    </p>
+</section>
+
+<section class="section" id="downloads">
+    <h2>Downloads</h2>
+    <p>
+        Os arquivos oficiais dos nossos jogos serão disponibilizados
+        aqui assim que estiverem preparados para publicação.
+    </p>
+</section>
+
+<footer>
+    KubicDev © 2026 — Sonhe. Crie. Jogue.
+</footer>
+
+</body>
+</html>
